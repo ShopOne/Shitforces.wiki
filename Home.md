@@ -1,1 +1,1 @@
-Welcome to the Shitforces wiki!
+一応wikiに環境導入と開発の軽い流れを書いています
